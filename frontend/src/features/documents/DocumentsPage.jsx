@@ -1,0 +1,1 @@
+export default function DocumentsPage() { return <><p className="eyebrow">PLANNED MODULE</p><h1>Documents</h1><section className="panel"><h2>Placeholder page</h2><p>Private project and company documents will be managed here.</p><p>This module is not implemented. No records are loaded or saved.</p></section></> }

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+target/
+.env
+.env.*
+!.env.example
+*.log
+.idea/
+.vscode/
+*.iml
+uploads/
+.storage/
+.npm-cache/
+.m2/
+.DS_Store
